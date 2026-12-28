@@ -1,26 +1,27 @@
-# Лабораториска вежба 2 - Рецепти
+# Lab 2 - Recipes
 
-Flutter апликација за преглед на категории, пребарување јадења и читање
-рецепти од [TheMealDB](https://www.themealdb.com/api.php). Почетниот екран
-прикажува категории; пребарувањето јадења користи `search.php` и ги ограничува
-резултатите на отворената категорија. Деталниот екран прикажува состојки,
-инструкции и YouTube видео кога е достапно. Случаен рецепт може да се отвори
-од AppBar.
+A Flutter app for browsing meal categories, searching for dishes and reading
+recipes from [TheMealDB](https://www.themealdb.com/api.php). The home screen
+shows the categories. Meal searches use `search.php` and limit results to the
+selected category. The details screen shows ingredients, instructions and a
+YouTube link when available. The link opens outside the app. A random recipe
+can be opened from the AppBar.
 
-## Стартување
+## Getting Started
 
-Потребен е инсталиран Flutter SDK. Од коренот на проектот изврши:
+Flutter SDK is required. From the project root, run:
 
 ```sh
 flutter pub get
 flutter run
 ```
 
-## Проверка
+## Checks
 
 ```sh
 flutter analyze
 flutter test
 ```
 
-Кодот е поделен во `lib/models`, `lib/screens`, `lib/services` и `lib/widgets`.
+The code is organized in `lib/models`, `lib/screens`, `lib/services` and
+`lib/widgets`.
