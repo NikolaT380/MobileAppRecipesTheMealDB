@@ -7,6 +7,11 @@ selected category. The details screen shows ingredients, instructions and a
 YouTube link when available. The link opens outside the app. A random recipe
 can be opened from the AppBar.
 
+## Screenshots
+
+Screenshots of the app are available in the
+[app_screenshots folder](./app_screenshots/).
+
 ## Getting Started
 
 Flutter SDK is required. From the project root, run:
